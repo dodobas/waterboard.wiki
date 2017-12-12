@@ -41,3 +41,68 @@ During this process more knowledge will be acquired about the platform and its c
 
 
 ### Request / Ajax / Rest Handling
+
+
+
+error handling / notifications
+
+
+Page Elements:
+---
+
+
+#### Navigation Bar
+
+	+------+------+----+-----+----+---------+---------+
+	| Logo | Home | Wb | Rep |    | Profile | Log out |
+	+------+------+----+-----+----+---------+---------+
+	
+- home [link]
+- waterboard [link]
+- reports [link]
+- profile [dropdown]
+	- update profile [link]
+	- change password [link]
+	- admin page [link]
+- logout [link]
+
+#### Collapsible SideBar
+
+#### Dashboard
+
+	+---------------------------------------+
+	| <             Dashboard     [rst all] |
+	+---------------------------------------+
+	|                   |  header     [btn] |
+	|                   +-------------------+
+	|     info          |                   |
+	|                   | line chart        |
+	|                   |                   |
+	+-------------------+-------------------+
+	|  cntry      [btn] |  captor     [btn] |
+	+-------------------+-------------------+
+	|                   |                   |
+	| pie chart         | pie chart         |
+	|                   |                   |
+	+-------------------+-------------------+
+	|  [drop]   [search by neame]     [btn] |
+	+-------------------+-------------------+
+	|                                       |
+	|                 line chart            |
+	|                                       |
+	+-------------------+-------------------+
+
+#### Charts
+Chart Holder With Header and Action Button
+
+Leaflet Map
+- zoom in button
+- zoom out button
+- Circle Drawing Tool
+- Polygon Drawing Tool
+- Line Drawing Tool
+- Icons
+- layer selector
+
+Accordion
+Form and Form Fields
