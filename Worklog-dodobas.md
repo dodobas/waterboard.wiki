@@ -1,13 +1,15 @@
 # TODO
 
-* start rebranding the service
 * create Feature update process simulation script to generate data
-    * most reports on the dashboard will show evolution of attributes and Features over time
-* clean `event_mapper` app
-    * seems like there are few models which were used in initial project (kartoza-hcid)
+  * most reports on the dashboard will show evolution of attributes and Features over time
 * clean abstract user model
-    * remove attributes that we do not need at the moment
+  * remove attributes that we do not need at the moment
 * deploy current service to Healthsites servers using a *waterboard.healthsites.io* domain
+  * add getsentry.io support when running in 'production' to understand what kind of errors occur (since there are no tests)
+* ask what to do with `Alert` and `Movement` functionalities, we might completely remove `event_mapper` app
+  * seems like there are few models which were used in initial project (kartoza-watchkeeper)
+  * move User management to a new app
+  * move Country model to a new app/service
 
 # 2017
 
@@ -15,5 +17,12 @@
 
 * forked repository and moved main development branch to master
 * removed `sms` and `notification` apps
-    * there are no notifications in the current POC
-    * implementation was at prototype level
+  * there are no notifications in the current POC
+  * implementation was at prototype level
+
+* moved view code from `event_mapper` to `healthsites`
+* slightly rebrand app:
+  * Watchkeeper -> Waterboard, Healthsite -> Water Feature
+* we should start building new backend to handle `Feature` data (geometry and attributes)
+  * we need add support for changeset management - evolution of Feature updates
+  * eventually we will be able to completely remove `healthsites` app
