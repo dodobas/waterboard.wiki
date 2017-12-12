@@ -3,30 +3,32 @@ Refactoring:
 
 What and why?
 
-code is outdated - code does not follow current web standards
-unused code exists
-no reusable code / code redundancy (functions, classes..)
+* code is outdated - code does not follow current web standards
+* unused code exists
+* no reusable code / code redundancy (functions, classes..)
+
 Before adding new features current client side code needs to be updated.
 
-During this action more knowledge will be acquired about the platform.
+During this process more knowledge will be acquired about the platform and its code state.
 
-
-
-code style is outdated
 ### General:
 
+1. use ES6
+1. no build process in this initial phaze
+1. focus on functional javascript part (logic not visual)
+1. use jQuery for visual stuff, use vanilla for everything else
+  - discuss replacing jQuery with vanilla (2nd - 3rd iteration)
 1. move hardcoded lists, objects to config objects(e.g. assessment types)
 1. remove unused functions, modules and libraries
 1. move away from global scope
 	- use namespaces
 	- create main js module (namespace) named hcid
 	
-1. use jQuery for visual stuff, use vanilla for everything else
-	- discuss replacing jQuery with vanilla (2nd - 3rd iteration)
-	
 ### External Libraries:
 
 1. combine leaflet custom controls into a module or class
+	1. can remove/add new control through config
+
 
 ### Markup:
 
@@ -39,6 +41,3 @@ code style is outdated
 
 
 ### Request / Ajax / Rest Handling
-
-
-
