@@ -1,6 +1,18 @@
 Refactoring:
 -----
 
+What and why?
+
+code is outdated - code does not follow current web standards
+unused code exists
+no reusable code / code redundancy (functions, classes..)
+Before adding new features current client side code needs to be updated.
+
+During this action more knowledge will be acquired about the platform.
+
+
+
+code style is outdated
 ### General:
 
 1. move hardcoded lists, objects to config objects(e.g. assessment types)
