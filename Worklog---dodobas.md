@@ -4,8 +4,9 @@
   * most reports on the dashboard will show evolution of attributes and Features over time
 * clean abstract user model
   * remove attributes that we do not need at the moment
-* deploy current service to Healthsites servers using a *waterboard.healthsites.io* domain
+* deploy current service to Healthsites servers using a *wathab-rural-infra.healthsites.io* domain
   * add getsentry.io support when running in 'production' to understand what kind of errors occur (since there are no tests)
+  * setup let's encrypt for that domain
 * ask what to do with `Alert` and `Movement` functionalities, we might completely remove `event_mapper` app
   * seems like there are few models which were used in initial project (kartoza-watchkeeper)
   * move User management to a new app
@@ -26,3 +27,6 @@
 * we should start building new backend to handle `Feature` data (geometry and attributes)
   * we need add support for changeset management - evolution of Feature updates
   * eventually we will be able to completely remove `healthsites` app
+
+* add and apply isort and flake8 modules
+  * eventually we should be able to setup TravisCI to build Docker images and execute basic code quality checks
