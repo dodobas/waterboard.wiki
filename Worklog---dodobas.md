@@ -11,6 +11,10 @@
   * seems like there are few models which were used in initial project (kartoza-watchkeeper)
   * move User management to a new app
   * move Country model to a new app/service
+* use/deploy Redis
+  * session storage for Django
+  * cache storage
+  * storage for Celery (replace rabbitmq)
 
 # 2017
 
@@ -30,3 +34,8 @@
 
 * add and apply isort and flake8 modules
   * eventually we should be able to setup TravisCI to build Docker images and execute basic code quality checks
+
+* updated deployment setup
+* fixed issues caused by JS files which define functions in the global namespace
+  * quick-fix https://django-pipeline.readthedocs.io/en/1.5.4/configuration.html#wrapped-javascript-output
+  * but it might cause more problems 
