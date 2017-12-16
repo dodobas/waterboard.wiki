@@ -1,3 +1,9 @@
+* Remove unused client side libraries, includes and code [x]
+* Move all client side code to `heathsites/` [x]
+* Begin namespacing globals -> `WB` [x]
+* Fix errors from moving files [x]
+* Add base Url, view and template for the Report Table [x]
+
 Refactoring:
 -----
 
