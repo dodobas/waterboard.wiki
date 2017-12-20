@@ -2,21 +2,27 @@
 
 * create Feature update process simulation script to generate data
   * most reports on the dashboard will show evolution of attributes and Features over time
-* clean abstract user model
-  * remove attributes that we do not need at the moment
 * deploy current service to Healthsites servers using a *wathab-rural-infra.healthsites.io* domain
   * add getsentry.io support when running in 'production' to understand what kind of errors occur (since there are no tests)
   * setup let's encrypt for that domain
-* ask what to do with `Alert` and `Movement` functionalities, we might completely remove `event_mapper` app
-  * seems like there are few models which were used in initial project (kartoza-watchkeeper)
-  * move User management to a new app
-  * move Country model to a new app/service
 * use/deploy Redis
   * session storage for Django
   * cache storage
   * storage for Celery (replace rabbitmq)
+* import sample data - available on Google Docs
+  * generate history data
 
 # 2017
+
+## Week 51
+
+* cleaned abstract user model
+  * removed attributes that we do not need at the moment
+  * moved templates and partial templates to webusers app
+* removed event_mapper app
+* removed watchkeeper_settings app
+* upgraded 3rd party Python modules to latest versions
+  * Celery was not updated (we need to clean/refactor celery)
 
 ## Week 50
 
@@ -38,4 +44,7 @@
 * updated deployment setup
 * fixed issues caused by JS files which define functions in the global namespace
   * quick-fix https://django-pipeline.readthedocs.io/en/1.5.4/configuration.html#wrapped-javascript-output
-  * but it might cause more problems 
+  * but it might cause more problems
+
+* started removing `event_mapper` app, ended up creating `country` and `webusers` apps
+  * general idea is that we start moving modified functionalities to new apps, that should eventually enable us to remove `healthsites` app
