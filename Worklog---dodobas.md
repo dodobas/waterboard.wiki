@@ -14,6 +14,13 @@
 
 # 2017
 
+## Week 52
+
+* refactor SQL, create `data` schema and move data tables to that schema
+  * the idea is that normal users won't bre able to access data directly
+* remove GZipMiddleware and gzip to the production deployment (uWSGI)
+  * add uwsgi.ini configuration file
+
 ## Week 51
 
 * cleaned abstract user model
@@ -23,6 +30,12 @@
 * removed watchkeeper_settings app
 * upgraded 3rd party Python modules to latest versions
   * Celery was not updated (we need to clean/refactor celery)
+* work on `get_events` pg function
+  * this function has the same behavior as the Python method, returns JSON text
+  * for the same sample dataset it is 15 times faster
+* fixed collectstatic errors
+  * several images were not accesible in the path specified in the css app
+* add LoginRequired to the table report page
 
 ## Week 50
 
