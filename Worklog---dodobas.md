@@ -5,12 +5,18 @@
 * deploy current service to Healthsites servers using a *wathab-rural-infra.healthsites.io* domain
   * add getsentry.io support when running in 'production' to understand what kind of errors occur (since there are no tests)
   * setup let's encrypt for that domain
-* use/deploy Redis
-  * session storage for Django
-  * cache storage
-  * storage for Celery (replace rabbitmq)
 * import sample data - available on Google Docs
   * generate history data
+* refactor healthsites templates
+  * move attribute related templates to the attributes app
+* replace data.id with data.uuid
+  * start with get_events pg function
+* fetch new Feature form on every map click
+  * currently we use data which is fetched for the current map view and it can be stale
+* refactor backend API calls:
+  * `get_map_features` - data that will be shown on the map
+  * `get_feature_form` - feature form which is rendered and validated on the backend 
+  * `get_data_for_dashboard_widget_1` - data prepared for the visualization on the dashboard
 
 # 2017
 
@@ -18,8 +24,13 @@
 
 * refactor SQL, create `data` schema and move data tables to that schema
   * the idea is that normal users won't bre able to access data directly
-* remove GZipMiddleware and gzip to the production deployment (uWSGI)
+* removed GZipMiddleware and gzip to the production deployment (uWSGI)
   * add uwsgi.ini configuration file
+* removed RabbitMQ and use/deploy Redis
+  * Redis is used for: session storage for Django, cache storage, storage for Celery
+* moved Attribute handling to the `attributes` app
+* added pg_add_feature function
+  * initial version of the Feature update function
 
 ## Week 51
 
