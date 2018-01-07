@@ -1,13 +1,14 @@
-_20180701_
+_20180107_
 
 - replace material css fonts with font awesome
+- update used contrib
 
 #### Table Reports
 
 	/healthsites-table-reports
 	
-- remove modal form on row click
-- redirect to Feature Details Page
+- remove modal form row click
+- add redirect to Feature Details Page event on row click
 
 ####  Feature Details
 
@@ -30,6 +31,7 @@ _20180701_
 
 ####  Dashboard 
 
+- New index page
 	/
 
 - Add navigation bar
@@ -51,18 +53,6 @@ _20180701_
 * Fix errors from moving files [x]
 * Add base Url, view and template for the Report Table [x]
 
-Refactoring:
------
-
-What and why?
-
-* code is outdated - code does not follow current web standards
-* unused code exists
-* no reusable code / code redundancy (functions, classes..)
-
-Before adding new features current client side code needs to be updated.
-
-During this process more knowledge will be acquired about the platform and its code state.
 
 ### General:
 
@@ -89,15 +79,6 @@ During this process more knowledge will be acquired about the platform and its c
 	3.  leave form templates intact (for now)
 	4.  main template view should return prepared template
 
-
-### Request / Ajax / Rest Handling
-
-
-
-error handling / notifications
-
-
-Page Elements:
 ---
 
 
