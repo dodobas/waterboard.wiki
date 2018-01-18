@@ -41,9 +41,12 @@
 # Group 3
 
 3.1. As a waterboard administrator I would like to download the waterboard application so that I can install it on my local server as a virtualbox appliance.
+
 3.2. As a waterboard administrator I would like to perform simple topo checks inside application.
     * Explore options that can be made available to users. (Two lines that are crossing share a point)
+
 3.3. As a waterboard administrator I would like to check in and check out XML data so that I can easily manage the data.
     * We need to ensure that exports are importable by other systems.
     * I would like to make use of this data in a mobile application 
+
 3.4. I would like to share the data in the application through a REST endpoint
