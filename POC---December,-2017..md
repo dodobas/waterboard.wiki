@@ -1,17 +1,21 @@
 # Group 1
 
-1. As a waterboard administrator I would like to edit ten attributes on nodes in the form of water points, reservoirs or pumping stations so that I can keep this data up to date.
-1. As a waterboard administrator I would like to add attribute data and group into the questionnaire so that I can update the data.
+1.1. As a waterboard administrator I would like to edit ten attributes on nodes in the form of water points, reservoirs or pumping stations so that I can keep this data up to date.
+
+1.2. As a waterboard administrator I would like to add attribute data and group into the questionnaire so that I can update the data.
     * Questionnaire should be displayed as a collapsable interface.
-1. As a waterboard administrator I would like to see the timestamp for a data update so that I can track when the update was made and by whom.
+
+1.3. As a waterboard administrator I would like to see the timestamp for a data update so that I can track when the update was made and by whom.
     * I want to see the evolution over time of selected attributes
         * attributes: yield, static_water_level
     * I would like to see how many times the record has been changed and by whom
-1. As a waterboard administrator I would like to view and generate a grid like report with one attribute per line.
+
+1.4. As a waterboard administrator I would like to view and generate a grid like report with one attribute per line.
     * For a user defined polygon area on the map (optional)
     * Export to XLSX
     * Users should be able to edit information of a selected grid row (location)
-1. As a waterboard administrator I would like to view a dashboard with ten metrics through pie charts and line graphs. 
+
+1.5. As a waterboard administrator I would like to view a dashboard with ten metrics through pie charts and line graphs. 
     * group selector: All or per Tabya (Tabya is a geographical region)
     * number of beneficiaries (number)
     * number of functional/non functional features (pie chart)
