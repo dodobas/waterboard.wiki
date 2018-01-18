@@ -24,12 +24,18 @@
 2.1. As a waterboard administrator I would like to edit ten attributes on line and surface features so that I can keep this data up to date. 
     * I can define and edit the area that is covered by the network.
     * I would like to add points, line, polygon data.
+
 2.2. As a waterboard administrator I would like to consume raster data from standardised web mapping services like Mapbox, Bing, ICRC sample population grid ect.
+
 2.3. Enable users to show/hide raster data as background layers. ICRC to present 3 satellite image files to be embedded in the system.
+
 2.4. As a waterboard administrator I would like to use Snap-to-point to improve accuracy and user experience.
+
 2.5. As a waterboard administrator I would like to export all data(point, line, polygon) to shape files so that I can send the data to colleagues in Geneva.
+
 2.6. As a waterboard administrator I would like to export data from ArcGIS so that I can import it into the waterpoint application.
     * The application will support the import of GEO database and shape files
+
 2.7. As a waterboard administrator I would like to restrict user edit rights by geographical area (Geofence). 
 
 # Group 3
