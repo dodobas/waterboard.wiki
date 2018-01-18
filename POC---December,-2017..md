@@ -21,7 +21,7 @@
 
 # Group 2
 
-1. As a waterboard administrator I would like to edit ten attributes on line and surface features so that I can keep this data up to date. 
+2.1. As a waterboard administrator I would like to edit ten attributes on line and surface features so that I can keep this data up to date. 
     * I can define and edit the area that is covered by the network.
     * I would like to add points, line, polygon data.
 1. As a waterboard administrator I would like to consume raster data from standardised web mapping services like Mapbox, Bing, ICRC sample population grid ect.
